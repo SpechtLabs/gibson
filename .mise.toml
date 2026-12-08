@@ -23,7 +23,7 @@ actionlint = "1.7.12"
 shellcheck = "0.12.0"
 # Lints the Dockerfile, and audits the workflows for injection, excessive
 # permissions and credential leaks.
-hadolint = "2.15.1"
+hadolint = "2.16.1"
 zizmor = "1.33.1"
 
 # Release tooling
