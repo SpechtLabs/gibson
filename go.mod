@@ -2,7 +2,7 @@ module github.com/spechtlabs/gibson
 
 go 1.26.8
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	charm.land/bubbletea/v2 v2.2.0
