@@ -9,7 +9,7 @@ name: gibson
 
 services:
   gibson:
-    image: ghcr.io/spechtlabs/gibson:latest@sha256:ef1f1338381728ab33807774e567a4bbf772d1d19b3cfddf63923609d81fff38
+    image: ghcr.io/spechtlabs/gibson:latest@sha256:0c02015b488e4b573126bd2ef7943a72fdec93ea8672a199d6c9996c98b930e2
     restart: unless-stopped
     ports:
       - "2222:2222"
