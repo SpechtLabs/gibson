@@ -24,7 +24,7 @@ shellcheck = "0.12.0"
 # Lints the Dockerfile, and audits the workflows for injection, excessive
 # permissions and credential leaks.
 hadolint = "2.19.0"
-zizmor = "1.33.1"
+zizmor = "1.34.0"
 
 # Release tooling
 goreleaser = "2.20.7"
