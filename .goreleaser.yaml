@@ -106,7 +106,7 @@ homebrew_casks:
       token: "{{ .Env.HOMEBREW_TAP_GITHUB_TOKEN }}"
     directory: Casks
     homepage: "https://github.com/SpechtLabs/gibson"
-    description: "A retro neon SpechtLabs intro for your terminal, also served over SSH"
+    description: "Retro neon SpechtLabs intro for your terminal, also served over SSH"
     skip_upload: auto
     commit_author:
       name: goreleaser-bot
