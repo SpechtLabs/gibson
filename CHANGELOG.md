@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.5](https://github.com/SpechtLabs/gibson/compare/v0.1.4...v0.1.5) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update module charm.land/bubbletea/v2 to v2.4.2 ([#137](https://github.com/SpechtLabs/gibson/issues/137)) ([b7d2732](https://github.com/SpechtLabs/gibson/commit/b7d2732702a7bb5368962ea66036d1e84a3493b0))
+* **deps:** update module charm.land/bubbletea/v2 to v2.5.0 ([#147](https://github.com/SpechtLabs/gibson/issues/147)) ([bf67a7d](https://github.com/SpechtLabs/gibson/commit/bf67a7d1a75097ca5861f13055281f1b183652e4))
+
 ## [0.1.4](https://github.com/SpechtLabs/gibson/compare/v0.1.3...v0.1.4) (2026-12-26)
 
 
